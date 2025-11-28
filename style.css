@@ -1,0 +1,15 @@
+body{background-color: darkblue;
+text-align: center;}
+button{width: 150px;
+height: 70px;
+border-radius:  100px;
+background-color: rgba(0, 255, 255, 0.829);
+box-shadow: 0 0 20px  aqua;
+cursor: pointer;
+margin-top: 50px;}
+
+button:hover{background-color: aqua;
+border: solid rgb(0, 0, 0);
+rotate: 15deg;
+box-shadow: 0 0 100px aqua;}
+h1{color: white;}
